@@ -6,6 +6,11 @@ covariance matrices and improve signal quality for downstream analysis.
 
 Academic project, Sapienza University of Rome — with G. Cakoni.
 
+<p align="center">
+  <img src="media/eeg_noising_denoising_flow.png" width="720" alt="Forward noising and learned denoising of EEG covariance matrices on the SPD manifold">
+  <br><em>Forward noising and learned denoising of EEG covariance matrices on the SPD manifold</em>
+</p>
+
 ## The problem
 
 EEG recordings are routinely corrupted by physiological artifacts: ocular (EOG),
